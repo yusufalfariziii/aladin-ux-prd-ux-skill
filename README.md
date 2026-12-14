@@ -5,6 +5,23 @@
 > Agent instructions: [agent.md](agent.md)  
 > Change log: [changelog.md](changelog.md)
 
+## Final Assessment Submission Index
+
+Dokumen dan tautan yang disiapkan untuk penilaian akhir:
+
+| Deliverable | Link |
+|---|---|
+| PRD | [README.md](README.md) |
+| Changelog | [Changelog.md](Changelog.md) |
+| Acceptance Criteria | [ACCEPTANCE-CRITERIA.md](ACCEPTANCE-CRITERIA.md) |
+| Agent instructions | [AGENTS.md](AGENTS.md) |
+| Design System | [DESIGN-SYSTEM.md](DESIGN-SYSTEM.md) |
+| Interaction Specification | [INTERACTION-SPEC.md](INTERACTION-SPEC.md) |
+| UX Specification | [UX-SPEC.md](UX-SPEC.md) |
+| Comparison PRD Only vs PRD + UX Skill | [COMPARISON-PRD-ONLY-VS-PRD-UX-SKILL.md](COMPARISON-PRD-ONLY-VS-PRD-UX-SKILL.md) |
+| Pengujian UX | [pengujian-ux/](pengujian-ux/) |
+| Website | [Prototype PRD + UX Skill](https://yusufalfariziii.github.io/aladin-ux-prd-ux-skill/) |
+
 ---
 
 # Product Requirements Document (PRD)
