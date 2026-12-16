@@ -2,8 +2,8 @@
 > Aplikasi web: [Buka deployment](https://yusufalfariziii.github.io/aladin-ux-prd-ux-skill/)  
 > Source code: [apps/web/](apps/web/)  
 > UX Skill: [UX-SKILL.md](UX-SKILL.md)  
-> Agent instructions: [agent.md](agent.md)  
-> Change log: [changelog.md](changelog.md)
+> Agent instructions: [AGENTS.md](AGENTS.md)  
+> Change log: [Changelog.md](Changelog.md)
 
 ## Final Assessment Submission Index
 

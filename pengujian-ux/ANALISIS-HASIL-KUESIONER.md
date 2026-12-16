@@ -1,60 +1,44 @@
 # Analisis Hasil Kuesioner — Aladin UX
 
-## 1. Status
+## Status
 
-Bagian ini merupakan template analisis. Isi jumlah respons, skor, dan kesimpulan setelah respons nyata terkumpul. Jangan mengisi angka contoh sebagai hasil penelitian.
+Template ini menunggu respons kuesioner yang benar-benar dikumpulkan. Jangan memasukkan data dari wawancara WS5 sebagai respons kuesioner usability.
 
-## 2. Ringkasan Responden
+## Ringkasan Partisipan
 
 | Indikator | Hasil aktual |
 |---|---|
-| Jumlah respons valid | Belum diisi |
-| Rentang usia dominan | Belum diisi |
-| Pengalaman belanja online | Belum diisi |
-| Pengalaman mobile banking | Belum diisi |
-| Pengalaman Virtual Account | Belum diisi |
+| Jumlah respons valid | Belum dikumpulkan |
+| Rentang usia | Belum dikumpulkan |
+| Pengalaman belanja online | Belum dikumpulkan |
+| Pengalaman mobile banking | Belum dikumpulkan |
+| Pengalaman Virtual Account | Belum dikumpulkan |
 
-## 3. Pengolahan System Usability Scale (SUS)
+## Perhitungan SUS
 
-Untuk setiap responden, hitung:
-- Item ganjil (1, 3, 5, 7, 9): skor jawaban dikurangi 1.
-- Item genap (2, 4, 6, 8, 10): 5 dikurangi skor jawaban.
-- Jumlah kontribusi dikalikan 2,5.
+Gunakan hanya 10 item SUS. Item ganjil (1, 3, 5, 7, 9) = jawaban − 1. Item genap (2, 4, 6, 8, 10) = 5 − jawaban. Jumlah kontribusi dikalikan 2,5.
 
-| Partisipan | Skor SUS (0–100) | Catatan |
-|---|---:|---|
-| U1 | Belum diisi | — |
-| U2 | Belum diisi | — |
-| U3 | Belum diisi | — |
-| Rata-rata | Belum dihitung | Hitung setelah data masuk. |
+| Partisipan | Skor SUS |
+|---|---:|
+| U1 | Belum ada respons |
+| U2 | Belum ada respons |
+| U3 | Belum ada respons |
+| Rata-rata | Belum dihitung |
 
-Skor SUS adalah ringkasan persepsi usability; jelaskan metode interpretasi yang dipakai dan jangan menyamakan skor SUS dengan keberhasilan penyelesaian tugas.
+## Pertanyaan Tambahan
 
-## 4. Analisis Pertanyaan Tambahan
-
-| Item | Fokus | Hasil aktual (jumlah/rata-rata) | Interpretasi |
+| Item | Fokus | Hasil aktual | Interpretasi |
 |---|---|---|---|
-| 11 | Kemudahan menemukan metode | Belum diisi | — |
-| 12 | Kejelasan status VA | Belum diisi | — |
-| 13 | Kejelasan langkah saat VA tidak tersedia | Belum diisi | — |
-| 14 | Kejelasan metode alternatif | Belum diisi | — |
-| 15 | Pemahaman simulasi | Belum diisi | — |
+| 11 | Kemudahan menemukan metode | Belum dikumpulkan | — |
+| 12 | Status VA tersedia | Belum dikumpulkan | — |
+| 13 | Pesan VA tidak tersedia | Belum dikumpulkan | — |
+| 14 | Pilihan alternatif | Belum dikumpulkan | — |
+| 15 | Pemahaman simulasi | Belum dikumpulkan | — |
 
-## 5. Tema Jawaban Terbuka
+## Jawaban Terbuka
 
-| Tema | Kutipan anonim/inti jawaban | Jumlah responden | Implikasi |
-|---|---|---:|---|
-| Kemudahan | Belum diisi | — | — |
-| Kebingungan | Belum diisi | — | — |
-| Saran | Belum diisi | — | — |
+Kelompokkan jawaban berdasarkan tema kemudahan, kebingungan, informasi VA tidak tersedia, dan saran. Sertakan kutipan anonim yang benar-benar ditulis partisipan.
 
-## 6. Kesimpulan Analisis Kuesioner
+## Kesimpulan
 
-Tuliskan:
-1. Jumlah dan karakteristik responden aktual.
-2. Ringkasan skor SUS (jika seluruh 10 item terisi).
-3. Item tambahan dengan nilai tertinggi dan terendah.
-4. Tema utama jawaban terbuka.
-5. Keterbatasan ukuran sampel dan cara distribusi.
-
-Kesimpulan akhir: **belum dapat ditulis sebelum respons kuesioner dikumpulkan.**
+Kesimpulan akhir baru dapat dibuat setelah respons diterima. Laporkan jumlah respons valid, skor SUS tiap partisipan, rata-rata, pola jawaban item tambahan, dan keterbatasan sampel.

@@ -1,31 +1,25 @@
 # Bukti Penyebaran Kuesioner — Aladin UX
 
-Bagian ini dipakai untuk mencatat bukti bahwa kuesioner benar-benar dibagikan kepada partisipan.
+Isi tabel ini setelah kuesioner benar-benar dibagikan.
 
-## 1. Informasi Distribusi
-
-| Data | Isian |
+| Data | Isian aktual |
 |---|---|
-| Nama kuesioner | Kuesioner Usability Prototype Aladin |
-| Link kuesioner | Tempel link Google Form / form yang digunakan |
-| Tanggal mulai dibagikan | Isi tanggal aktual |
-| Tanggal terakhir menerima respons | Isi tanggal aktual |
-| Media distribusi | WhatsApp / tatap muka / media lain |
-| Jumlah orang yang menerima link | Isi jumlah aktual |
-| Jumlah respons masuk | Isi jumlah aktual |
+| Link Google Form | Belum dibuat |
+| Tanggal mulai penyebaran | Belum dibagikan |
+| Tanggal terakhir respons | Belum ada respons |
+| Media distribusi | Belum ditentukan |
+| Jumlah penerima | Belum ada data |
+| Jumlah respons valid | Belum ada data |
 
-## 2. Daftar Bukti
+## Bukti yang harus dilampirkan
 
-| No. | Jenis bukti | Nama file/link | Keterangan |
+| No. | Jenis bukti | Status | Catatan |
 |---|---|---|---|
-| 1 | Screenshot formulir/kuesioner | Belum diunggah | Tampilkan pertanyaan, tanpa membuka data sensitif. |
-| 2 | Screenshot pesan penyebaran | Belum diunggah | Samarkan nomor telepon, nama, dan foto profil. |
-| 3 | Foto/video proses pengisian (opsional) | Belum diunggah | Minta persetujuan sebelum merekam. |
-| 4 | Bukti respons masuk | Belum diunggah | Tutup/samarkan identitas dan alamat email. |
+| 1 | Screenshot kuesioner/Form | Instrumen tersedia; Form belum dibuat | Tampilkan pertanyaan yang dibagikan. |
+| 2 | Screenshot pesan penyebaran | Belum ada | Samarkan nama, nomor telepon, dan foto profil. |
+| 3 | Screenshot ringkasan respons | Belum ada | Ambil setelah respons masuk. |
+| 4 | Dokumentasi sesi uji | Belum ada | Opsional; harus mendapat persetujuan. |
 
-## 3. Etika dan Privasi
+## Privasi
 
-- Jangan mengunggah nomor telepon, alamat email, nama lengkap, foto profil, atau identitas partisipan tanpa persetujuan.
-- Jangan membuat screenshot bukti palsu atau merekayasa tanggal pengiriman.
-- Bila pengisian menggunakan hardcopy, pindai lembar yang sudah diisi setelah mendapat izin.
-- Simpan bukti asli secara pribadi dan bagikan versi yang sudah disamarkan.
+Jangan mengunggah nama lengkap, nomor telepon, alamat email, atau data sensitif tanpa persetujuan. Jangan merekayasa tanggal distribusi atau bukti pengisian.
