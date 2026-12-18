@@ -1,32 +1,44 @@
-# Paket Pengujian UX — Aladin
+# Paket Pengujian UX — Perbandingan Prototype A dan B
 
-Folder ini menjadi tautan pengumpulan Pengujian UX sesuai arahan penilaian akhir.
+## Link Prototype
+
+- **Prototype A — PRD Only (baseline):** https://yusufalfariziii.github.io/aladin-ux-vibe-code/
+- **Prototype B — PRD + UX Skill (enhanced):** https://yusufalfariziii.github.io/aladin-ux-prd-ux-skill/
+
+Gunakan kedua versi untuk setiap partisipan. Jangan mengganti versi di tengah satu rangkaian tugas tanpa mencatatnya.
 
 ## Isi Paket
 
 | Kebutuhan dosen | Dokumen |
 |---|---|
-| 5.1 Kuesioner | [KUESIONER-USABILITY.md](KUESIONER-USABILITY.md) dan [Kuesioner Word](https://github.com/yusufalfariziii/aladin-ux-prd-ux-skill/blob/main/pengujian-ux/KUESIONER-USABILITY.md) |
-| 5.2 Bukti penyebaran kuesioner | [BUKTI-PENYEBARAN.md](BUKTI-PENYEBARAN.md) |
-| 5.3 Analisa hasil kuesioner | [ANALISIS-HASIL-KUESIONER.md](ANALISIS-HASIL-KUESIONER.md) |
-| 5.4 Analisa UX | [ANALISIS-UX.md](ANALISIS-UX.md) |
-| Panduan membuat Google Form | [PANDUAN-GOOGLE-FORMS.md](PANDUAN-GOOGLE-FORMS.md) |
-| Lembar observasi tugas | [LEMBAR-OBSERVASI.md](LEMBAR-OBSERVASI.md) |
+| Kuesioner | [KUESIONER-USABILITY.md](KUESIONER-USABILITY.md) |
+| Bukti penyebaran | [BUKTI-PENYEBARAN.md](BUKTI-PENYEBARAN.md) |
+| Analisis hasil | [ANALISIS-HASIL-KUESIONER.md](ANALISIS-HASIL-KUESIONER.md) |
+| Analisis UX | [ANALISIS-UX.md](ANALISIS-UX.md) |
+| Lembar observasi perbandingan A/B | [LEMBAR-OBSERVASI.md](LEMBAR-OBSERVASI.md) |
+| Panduan Google Forms | [PANDUAN-GOOGLE-FORMS.md](PANDUAN-GOOGLE-FORMS.md) |
+| Perbandingan implementasi | [COMPARISON-PRD-ONLY-VS-PRD-UX-SKILL.md](../COMPARISON-PRD-ONLY-VS-PRD-UX-SKILL.md) |
 
-## Prototype
+## Prosedur Perbandingan
 
-Pilih satu versi dan gunakan URL yang sama untuk semua partisipan pada satu rangkaian pengujian:
-- [Prototype PRD Only](https://yusufalfariziii.github.io/aladin-ux-vibe-code/)
-- [Prototype PRD + UX Skill](https://yusufalfariziii.github.io/aladin-ux-prd-ux-skill/)
+1. Minta persetujuan partisipan sebelum mulai.
+2. Jalankan T1–T4 pada versi pertama.
+3. Isi SUS dan pertanyaan khusus versi yang baru dicoba.
+4. Beri jeda singkat, reset ke Beranda, lalu jalankan T1–T4 pada versi kedua.
+5. Isi SUS dan pertanyaan khusus versi kedua.
+6. Setelah kedua versi selesai, isi pertanyaan perbandingan.
+7. Catat task completion, waktu, kesalahan, bantuan, komentar, dan bukti sesi.
 
-Kedua website saat ini berasal dari baseline frontend yang sama. Karena itu, jangan menyimpulkan salah satunya lebih usable sebelum ada pembeda yang diuji dan data yang sebanding.
+Urutan versi:
+- U1: A lalu B.
+- U2: B lalu A.
+- U3: A lalu B.
 
-## Status Saat Ini
+## Status Pengumpulan
 
-- Instrumen kuesioner: tersedia.
-- Instrumen observasi T1–T4: tersedia.
-- Template analisis SUS: tersedia pada file Excel pendamping.
-- Bukti penyebaran: harus ditambahkan setelah form benar-benar dibagikan.
-- Respons dan analisis: harus diisi setelah jawaban nyata diterima.
+- Instrumen kuesioner dan observasi tersedia.
+- Bukti penyebaran harus ditambahkan setelah form benar-benar dibagikan.
+- Respons dan observasi harus berasal dari sesi aktual.
+- Analisis SUS dan UX belum boleh disimpulkan sebelum data masuk.
 
-**Catatan:** Paket ini belum menjadi hasil pengujian yang selesai sampai bukti penyebaran, respons, observasi, dan analisis aktual ditambahkan. Jangan mengisi hasil fiktif.
+Jangan mengarang persetujuan, hasil, skor, durasi, bukti penyebaran, atau komentar partisipan.
