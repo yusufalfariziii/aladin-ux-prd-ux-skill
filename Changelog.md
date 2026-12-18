@@ -1,22 +1,25 @@
 # Changelog — PRD Only + UX Skill
 
-## [1.2.0] — 2026-12-16
-### Added
-- Added `PANDUAN-GOOGLE-FORMS.md` explaining how to create and distribute the questionnaire.
-- Added `LEMBAR-OBSERVASI.md` with T1–T4 task scenarios and participant observation table.
-- Expanded `pengujian-ux/README.md` with a complete submission index for questionnaire, distribution evidence, questionnaire analysis, and UX analysis.
-- Updated `ANALISIS-HASIL-KUESIONER.md`, `ANALISIS-UX.md`, and `BUKTI-PENYEBARAN.md` as evidence-grounded templates.
-- Standardized required filenames to `Changelog.md` and `AGENTS.md`; removed lowercase duplicates.
-- Updated README navigation and final-assessment submission index.
+## [1.3.0] — 2026-12-18
+### Changed
+- Enhanced Prototype B while preserving PRD Only as the baseline Prototype A.
+- Added visible version identification in the header.
+- Reworked VA unavailable screen with explicit status, explanation, consequence, next-step sequence, and alternative preview.
+- Added explanations and requirements for QRIS, Transfer Bank, and E-Wallet.
+- Removed default alternative selection; CTA remains disabled until a method is selected.
+- Added selected-method summary, simulation feedback, explicit disclaimer, and contextual return actions.
+- Updated interaction specification, design system, UX requirements, acceptance criteria, comparison document, and comparative testing protocol.
 
-### Notes
-- Actual questionnaire responses, evidence of distribution, and usability session findings are still to be collected.
-- No results, consent, participant feedback, or usability scores have been fabricated.
-- The two prototype frontends currently share the same baseline UI; the comparison describes development approach/documentation rather than a measured usability advantage.
+### Validation
+- GitHub Actions build and deployment completed successfully for the application code.
+- Comparative usability has not yet been tested with participants; no superiority claim is made.
+
+## [1.2.0] — 2026-12-16
+- Added questionnaire distribution guide, observation sheet, and analysis templates.
+- Standardized final-assessment filenames and submission index.
 
 ## [1.1.0] — 2026-12-14
-- Added `ACCEPTANCE-CRITERIA.md`, `AGENTS.md`, `DESIGN-SYSTEM.md`, `INTERACTION-SPEC.md`, and `UX-SPEC.md`.
-- Added project comparison document and initial UX testing package.
+- Added acceptance criteria, agent instructions, design system, interaction specification, UX specification, comparison document, and UX testing package.
 
 ## [1.0.0] — 2026-11-30
 - Initial PRD Only + UX Skill repository setup with PRD, UX Skill, React + Vite prototype, wireframes, and GitHub Pages workflow.

@@ -1,9 +1,17 @@
 > **Repository PRD Only + UX Skill — Aladin UX**  
-> Aplikasi web: [Buka deployment](https://yusufalfariziii.github.io/aladin-ux-prd-ux-skill/)  
+> **Prototype B — versi peningkatan UX**  
+> Aplikasi web: [Buka Prototype B](https://yusufalfariziii.github.io/aladin-ux-prd-ux-skill/)  
 > Source code: [apps/web/](apps/web/)  
 > UX Skill: [UX-SKILL.md](UX-SKILL.md)  
 > Agent instructions: [AGENTS.md](AGENTS.md)  
 > Change log: [Changelog.md](Changelog.md)
+
+## Versi Project untuk Pengujian Komparatif
+
+- **Prototype A — PRD Only (baseline):** https://yusufalfariziii.github.io/aladin-ux-vibe-code/
+- **Prototype B — PRD + UX Skill (versi peningkatan UX):** https://yusufalfariziii.github.io/aladin-ux-prd-ux-skill/
+
+Prototype B memiliki peningkatan yang dapat diamati pada layar VA tidak tersedia dan pemilihan metode alternatif. Gunakan tugas yang sama untuk kedua versi dan catat hasil secara terpisah.
 
 ## Final Assessment Submission Index
 

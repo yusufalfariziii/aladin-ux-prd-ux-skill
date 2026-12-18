@@ -1,69 +1,67 @@
-# Interaction Specification — Aladin UX
+# Interaction Specification — Prototype B (PRD + UX Skill)
 
 ## 1. Tujuan
 
-Dokumen ini mendefinisikan perilaku layar dan transisi utama pada prototype pembayaran VA.
+Mendefinisikan perilaku Prototype B yang dikembangkan sebagai versi peningkatan di atas baseline Prototype A.
 
-## 2. Daftar Layar dan Perilaku
+## 2. Identitas
 
-| ID | Layar | Tujuan | Interaksi |
-|---|---|---|---|
-| INT-01 | Beranda | Menjadi titik awal dan pintu demonstrasi. | Shortcut Bayar & Beli; pintasan skenario VA tersedia/tidak tersedia. |
-| INT-02 | Bayar & Beli | Menampilkan pilihan metode. | Virtual Account membuka skenario VA tersedia; pintasan membuka skenario VA tidak tersedia; metode lain membuka pilihan alternatif. |
-| INT-03 | Virtual Account | Menampilkan informasi VA tersedia. | Salin nomor VA contoh; lanjutkan ke konfirmasi; buka skenario tidak tersedia untuk demonstrasi. |
-| INT-04 | Konfirmasi Pembayaran | Memeriksa detail sebelum aksi akhir simulasi. | Konfirmasi (Simulasi) hanya menampilkan feedback; tombol kembali kembali ke VA. |
-| INT-05 | VA Tidak Tersedia | Menjelaskan status tidak tersedia dan alternatif. | Pilih Metode Lain membuka daftar pilihan. |
-| INT-06 | Metode Pembayaran | Memilih alternatif saat VA tidak tersedia. | Pilih QRIS/Transfer Bank/E-Wallet; lanjutkan menampilkan feedback simulasi; kembali ke layar sebelumnya. |
+- Prototype A: PRD Only — baseline.
+- Prototype B: PRD + UX Skill — versi peningkatan kejelasan status VA, alternatif, CTA, feedback, dan navigasi.
 
-## 3. Alur Utama
+## 3. Daftar Layar
 
-### A. VA tersedia
-Beranda → Bayar & Beli → Virtual Account → Konfirmasi Pembayaran → Feedback simulasi.
+| ID | Layar | Perilaku Prototype B |
+|---|---|---|
+| INT-01 | Beranda | Menampilkan label Prototype B dan shortcut skenario VA tersedia/tidak tersedia. |
+| INT-02 | Bayar & Beli | Menyediakan akses ke VA serta shortcut yang jelas menuju skenario tidak tersedia. |
+| INT-03 | Virtual Account | Memperlihatkan status tersedia serta data contoh/simulasi. |
+| INT-04 | Konfirmasi Pembayaran | Menunjukkan ringkasan dan feedback konfirmasi simulasi; tidak memproses transaksi. |
+| INT-05 | VA Tidak Tersedia | Menampilkan status, arti kondisi, konsekuensi, langkah berikutnya, dan preview tiga alternatif. |
+| INT-06 | Metode Pembayaran | Menjelaskan fungsi dan kebutuhan QRIS, Transfer Bank, dan E-Wallet; pengguna harus memilih satu metode. |
+| INT-07 | Feedback Pilihan | Menampilkan ringkasan metode terpilih, data pesanan contoh, langkah berikutnya, dan disclaimer. |
 
-Expected behavior:
-1. Pengguna dapat mengenali status VA tersedia.
-2. Nomor VA dan nominal diberi label data simulasi.
-3. Pengguna memeriksa detail sebelum konfirmasi.
-4. Konfirmasi tidak mengirim pembayaran dan menampilkan penjelasan simulasi.
+## 4. Alur VA Tidak Tersedia
 
-### B. VA tidak tersedia
-Beranda atau Bayar & Beli → VA Tidak Tersedia → Metode Pembayaran → Feedback pemilihan simulasi.
+Beranda/Bayar & Beli → VA Tidak Tersedia → Lihat dan Pilih Metode Alternatif → pilih metode → Lanjutkan dengan metode terpilih → Ringkasan Pilihan Simulasi.
 
-Expected behavior:
-1. Status tidak tersedia dinyatakan secara eksplisit.
-2. Penjelasan menyatakan bahwa kondisi tersebut hanya skenario prototype.
-3. Pengguna dapat menemukan pilihan alternatif.
-4. Pemilihan metode tidak mengeksekusi transaksi nyata.
+Pada layar VA Tidak Tersedia, Prototype B menjelaskan:
+1. Keadaan: Virtual Account belum dapat digunakan pada skenario ini.
+2. Arti: pengguna belum dapat melanjutkan dengan VA untuk pesanan contoh.
+3. Tindakan: lihat alternatif, pilih metode, periksa ringkasan.
+4. Batasan: ini skenario prototype, bukan pemeriksaan layanan bank real-time.
 
-## 4. Navigation and State
+## 5. Pilihan Alternatif
 
-- Navigasi layar dikelola melalui state React lokal.
-- Tombol kembali mengikuti riwayat layar sebelumnya.
-- Shortcut Beranda mengembalikan layar ke halaman awal.
-- Setiap pergantian layar mengembalikan scroll ke bagian atas.
-- State pilihan metode alternatif hanya berlaku selama sesi prototype.
-- Refresh browser mengembalikan prototype ke state awal; tidak ada persistensi backend.
+- QRIS: pembayaran nyata memerlukan kode QR dari merchant; prototype tidak membuat atau memindai kode QR.
+- Transfer Bank: pembayaran nyata memerlukan pemeriksaan bank, nomor rekening, dan nama penerima; prototype tidak menyediakan detail rekening nyata.
+- E-Wallet: pembayaran nyata bergantung pada dukungan merchant; prototype tidak membuka atau menghubungkan aplikasi e-wallet.
 
-## 5. Error, Empty, and Feedback States
+Tidak ada metode yang dipilih secara default. Tombol lanjut tetap nonaktif sampai pengguna memilih metode.
 
-- Jika pengguna masuk ke VA tidak tersedia, tampilkan pesan status dan pilihan langkah berikutnya.
-- Jika metode alternatif dipilih, tampilkan metode yang dipilih dan penjelasan bahwa aksi hanya simulasi.
-- Jangan menampilkan loading atau status jaringan yang mengesankan pemeriksaan bank real-time.
-- Tidak ada pembayaran atau penyimpanan transaksi sesungguhnya.
+## 6. Feedback dan Navigasi
 
-## 6. Microcopy Baseline
+Setelah pengguna melanjutkan:
+- nama metode terpilih ditampilkan;
+- ringkasan pesanan dan nominal ditandai sebagai simulasi;
+- langkah berikutnya dijelaskan secara konseptual;
+- pesan menyatakan tidak ada saldo yang dipotong, rekening yang diakses, atau transaksi yang dikirim;
+- pengguna dapat mengubah pilihan atau kembali ke informasi VA tidak tersedia.
+
+Navigasi dikelola oleh state React lokal. Refresh mengembalikan prototype ke state awal.
+
+## 7. Microcopy Baseline
 
 | Kondisi | Copy |
 |---|---|
-| VA tersedia | “Virtual Account tersedia” |
-| VA tidak tersedia | “Virtual Account tidak tersedia” |
-| Penjelasan | “Pada skenario ini, metode Virtual Account belum dapat digunakan. Kamu masih dapat melihat pilihan pembayaran lain.” |
-| Aksi alternatif | “Pilih Metode Lain” |
-| Konfirmasi | “Konfirmasi (Simulasi)” |
-| Feedback | “Ini hanya simulasi dan belum melakukan transaksi.” |
+| Status | “Virtual Account belum dapat digunakan” |
+| Arti kondisi | “Kamu belum bisa melanjutkan pembayaran dengan VA pada skenario ini.” |
+| Konteks | “Ini adalah kondisi simulasi pada prototype, bukan pemeriksaan layanan bank secara langsung.” |
+| CTA | “Lihat dan Pilih Metode Alternatif” |
+| CTA terpilih | “Lanjutkan dengan [metode]” |
+| Feedback | “[Metode] menjadi pilihanmu. Ini hanya simulasi dan tidak ada transaksi yang diproses.” |
+| Kembali | “Kembali ke informasi VA tidak tersedia” |
 
-## 7. Known Limitations
+## 8. Batasan
 
-- Data transaksi, merchant, nomor VA, dan nominal merupakan data contoh.
-- Tidak ada backend, database, pembayaran, atau integrasi pihak ketiga.
-- Beberapa elemen navigasi hanya bersifat konseptual.
+Semua status, merchant, nomor VA, nominal, dan metode hanya data demonstrasi. Tidak ada backend transaksi, integrasi bank/payment gateway, rekening nyata, atau pembayaran sungguhan.

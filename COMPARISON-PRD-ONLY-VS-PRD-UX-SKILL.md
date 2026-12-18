@@ -1,45 +1,45 @@
 # Perbandingan Project PRD Only dan PRD + UX Skill
 
-## 1. Tujuan Perbandingan
+## 1. Identitas Versi
 
-Dokumen ini menjelaskan perbedaan pendekatan pengembangan antara dua repository project Vibe Code. Perbandingan dibuat berdasarkan artefak dan source code yang tersedia di repository, bukan klaim hasil usability yang belum diukur.
-
-## 2. Identitas Project
-
-| Aspek | PRD Only | PRD + UX Skill |
+| Aspek | Prototype A — PRD Only | Prototype B — PRD + UX Skill |
 |---|---|---|
 | Repository | [aladin-ux-vibe-code](https://github.com/yusufalfariziii/aladin-ux-vibe-code) | [aladin-ux-prd-ux-skill](https://github.com/yusufalfariziii/aladin-ux-prd-ux-skill) |
-| Website | [Prototype PRD Only](https://yusufalfariziii.github.io/aladin-ux-vibe-code/) | [Prototype PRD + UX Skill](https://yusufalfariziii.github.io/aladin-ux-prd-ux-skill/) |
-| Acuan utama | PRD pada README | PRD pada README ditambah UX Skill dan spesifikasi UX/UI/interaksi |
-| Instruksi agent | Tidak memiliki paket dokumen spesifikasi UX terpisah yang diwajibkan | AGENTS.md, UX-SPEC.md, DESIGN-SYSTEM.md, INTERACTION-SPEC.md, ACCEPTANCE-CRITERIA.md |
-| Dokumentasi proses | PRD dan Changelog | PRD, Changelog, UX Skill, spesifikasi, acceptance criteria, dan instruksi agent |
+| Website | [Buka Prototype A](https://yusufalfariziii.github.io/aladin-ux-vibe-code/) | [Buka Prototype B](https://yusufalfariziii.github.io/aladin-ux-prd-ux-skill/) |
+| Acuan | PRD sebagai dokumen kebutuhan utama. | PRD + UX Skill + UX/UI/interaction specs + acceptance criteria + AGENTS. |
+| Peran | Baseline pembanding. | Versi peningkatan UX untuk diuji. |
 
-## 3. Perbedaan Pendekatan
+## 2. Perbedaan Implementasi
 
-| Area | PRD Only | PRD + UX Skill |
+| Area | Prototype A — PRD Only | Prototype B — PRD + UX Skill |
 |---|---|---|
-| Dasar kebutuhan | Menggunakan kebutuhan dan batasan dalam PRD. | Menggunakan PRD serta pedoman UX untuk menerjemahkan kebutuhan ke keputusan desain. |
-| Konsistensi visual | Mengandalkan arahan visual di PRD dan implementasi. | Memiliki DESIGN-SYSTEM.md sebagai rujukan token, komponen, dan aksesibilitas dasar. |
-| Perilaku interaksi | Dijelaskan pada PRD/user flow dan source code. | Dirinci dalam INTERACTION-SPEC.md per layar dan alur. |
-| Kriteria verifikasi | Acceptance criteria tercantum di PRD. | Kriteria dipisah dalam ACCEPTANCE-CRITERIA.md agar mudah diperiksa. |
-| Instruksi coding agent | Mengikuti PRD dan kebutuhan task. | Mengikuti AGENTS.md, PRD, UX-SPEC, design system, interaction spec, dan acceptance criteria. |
-| Traceability | Requirement dihubungkan dengan fitur dalam PRD. | Requirement ditelusuri sampai spesifikasi, interaksi, dan kriteria verifikasi. |
+| Pesan VA tidak tersedia | Status dan penjelasan singkat. | Panel bertingkat: status, arti kondisi, konsekuensi, dan keterangan simulasi. |
+| Arahan berikutnya | Tombol menuju metode lain. | Langkah berikutnya bernomor dan preview alternatif. |
+| Alternatif pembayaran | Daftar metode relatif ringkas. | QRIS, Transfer Bank, dan E-Wallet dilengkapi fungsi serta kebutuhan masing-masing. |
+| Pemilihan metode | Interaksi pilihan sederhana. | Tidak ada pilihan default; CTA nonaktif sampai pengguna memilih. |
+| Feedback | Pesan konfirmasi singkat. | Ringkasan metode, pesanan contoh, langkah berikutnya, dan disclaimer simulasi. |
+| Navigasi | Tombol kembali. | Aksi kembali kontekstual dan opsi mengubah pilihan. |
+| Identitas versi | Label Prototype A. | Label Prototype B. |
 
-## 4. Kondisi Implementasi Saat Ini
+## 3. Pemetaan ke UX Requirements
 
-Kedua prototype frontend pada awal pemisahan repository berasal dari baseline source code React + Vite yang sama. Keduanya kemudian diberi shortcut skenario VA tersedia/tidak tersedia pada halaman Beranda dan Bayar & Beli.
+| Requirement | Perubahan Prototype B |
+|---|---|
+| UX-01 | Menjelaskan fungsi setiap metode alternatif. |
+| UX-02 | Menjelaskan status VA sebagai skenario prototype, bukan pemeriksaan real-time. |
+| UX-03 | Memperjelas arti status VA tidak tersedia dan memberi beberapa pilihan/tindakan. |
+| UX-04 | Menambah urutan langkah, CTA spesifik, validasi pilihan, feedback, dan jalur kembali. |
 
-Karena itu, pada versi yang dibandingkan sekarang, perbedaan yang dapat dipastikan terutama berada pada **kelengkapan dokumentasi dan pedoman pengembangan**, bukan pada bukti bahwa satu prototype menghasilkan usability yang lebih tinggi daripada prototype lainnya.
+## 4. Prosedur Pengujian Komparatif
 
-## 5. Kesimpulan yang Dapat Dipertanggungjawabkan
+- Gunakan instruksi tugas T1–T4 yang sama pada kedua versi.
+- Gunakan perangkat, browser, kondisi jaringan, dan moderator yang sama sejauh memungkinkan.
+- Urutan pengujian diseimbangkan: U1 A→B, U2 B→A, U3 A→B.
+- Reset prototype ke Beranda dan beri jeda singkat sebelum versi kedua.
+- Catat waktu, task completion, error, bantuan, komentar, dan skor SUS untuk masing-masing versi.
+- Berikan kuesioner penilaian yang sama sesudah setiap versi.
+- Setelah kedua versi, tanyakan preferensi dan alasan partisipan.
 
-- PRD Only menunjukkan pendekatan Vibe Coding dengan PRD sebagai dokumen kebutuhan utama.
-- PRD + UX Skill menambahkan pedoman UX, design system, spesifikasi interaksi, instruksi agent, dan acceptance criteria untuk membuat proses pengembangan lebih terarah serta dapat diperiksa.
-- Belum dapat disimpulkan bahwa PRD + UX Skill menghasilkan prototype yang lebih usable sebelum keduanya diuji dengan metode dan partisipan yang sebanding.
-- Perbandingan kualitas UX perlu dilanjutkan dengan pengujian pengguna dan analisis hasil pada folder `pengujian-ux/`.
+## 5. Batas Kesimpulan
 
-## 6. Rujukan
-
-- [Repository PRD Only](https://github.com/yusufalfariziii/aladin-ux-vibe-code)
-- [Repository PRD + UX Skill](https://github.com/yusufalfariziii/aladin-ux-prd-ux-skill)
-- [Pengujian UX](./pengujian-ux/README.md)
+Prototype B sekarang memiliki perubahan interaksi dan tampilan yang dapat diamati. Namun, belum boleh disimpulkan lebih usable sebelum data pengujian komparatif dikumpulkan dan dianalisis. Dengan tiga partisipan, simpulan merupakan temuan awal dan tidak digeneralisasi ke semua pengguna Aladin.

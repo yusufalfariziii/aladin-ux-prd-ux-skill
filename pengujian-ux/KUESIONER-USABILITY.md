@@ -1,58 +1,34 @@
-# Kuesioner Usability — Prototype Aladin
+# Kuesioner Perbandingan Usability Prototype A dan B — Aladin
 
-## Pengantar dan Persetujuan
+## Petunjuk
 
-Kuesioner ini digunakan untuk mengevaluasi prototype konseptual Aladin yang berfokus pada pembayaran Virtual Account (VA). Prototype bukan layanan perbankan aktif. Nomor VA, nominal, merchant, status ketersediaan, dan konfirmasi hanya simulasi.
+Partisipan mencoba kedua prototype dan mengisi penilaian ini **dua kali**: satu kali setelah Prototype A dan satu kali setelah Prototype B. Gunakan pertanyaan yang sama untuk masing-masing versi. Setelah dua penilaian selesai, jawab pertanyaan perbandingan pada bagian akhir.
 
-Keikutsertaan bersifat sukarela. Jawaban digunakan untuk tugas Rekayasa Interaksi (UX). Jangan menuliskan PIN, OTP, kata sandi, nomor rekening, atau data finansial pribadi. Dokumentasi foto/video hanya dilakukan dengan persetujuan terpisah.
+Prototype A — PRD Only: https://yusufalfariziii.github.io/aladin-ux-vibe-code/
 
-**Pertanyaan persetujuan:** Apakah Anda bersedia mengikuti evaluasi dan mengisi kuesioner ini?
-- Ya, bersedia.
-- Tidak bersedia.
+Prototype B — PRD + UX Skill: https://yusufalfariziii.github.io/aladin-ux-prd-ux-skill/
 
-Jika memilih “Tidak bersedia”, hentikan pengisian dan jangan masukkan respons ke analisis.
+Seluruh data transaksi adalah simulasi. Jangan memasukkan PIN, OTP, password, nomor rekening, atau informasi finansial pribadi.
 
-## A. Profil Singkat Partisipan
+## A. Persetujuan dan Profil
 
-1. Kode partisipan: U1 / U2 / U3 / lainnya: ______
-2. Rentang usia:
-   - Di bawah 18 tahun
-   - 18–20 tahun
-   - 21–25 tahun
-   - 26–30 tahun
-   - Di atas 30 tahun
-   - Memilih tidak menjawab
-3. Apakah Anda pernah melakukan pembayaran belanja online?
-   - Ya, sering
-   - Ya, kadang-kadang
-   - Belum pernah
-4. Apakah Anda pernah menggunakan mobile banking?
-   - Ya
-   - Tidak
-5. Apakah Anda pernah menggunakan Virtual Account untuk pembayaran online?
-   - Ya, sering
-   - Ya, pernah
-   - Pernah mendengar tetapi belum pernah menggunakan
-   - Belum pernah
+1. Apakah Anda bersedia mengikuti evaluasi ini? (Ya / Tidak)
+2. Kode partisipan (U1/U2/U3): ______
+3. Rentang usia: <18 / 18–20 / 21–25 / 26–30 / >30 / memilih tidak menjawab.
+4. Apakah pernah melakukan pembayaran belanja online? Sering / kadang-kadang / belum pernah.
+5. Apakah pernah menggunakan mobile banking? Ya / Tidak.
+6. Apakah pernah menggunakan Virtual Account? Sering / pernah / pernah mendengar / belum pernah.
+7. Perangkat dan browser: ______
+8. Tanggal dan waktu sesi: ______
+9. Urutan versi yang dicoba: A→B / B→A.
 
-## B. Konteks Sesi
+## B. Penilaian Setelah Prototype A (PRD Only)
 
-6. Prototype yang digunakan:
-   - PRD Only
-   - PRD + UX Skill
-7. Perangkat:
-   - Ponsel
-   - Laptop/desktop
-8. Browser: __________________
-9. Tanggal sesi: __________________
-10. Waktu sesi: __________________
+Isi segera setelah menyelesaikan tugas T1–T4 di Prototype A.
 
-## C. Penilaian Usability (Skala 1–5)
+### System Usability Scale (SUS)
 
-Pilih satu jawaban untuk setiap pernyataan:
-1 = Sangat tidak setuju; 2 = Tidak setuju; 3 = Netral; 4 = Setuju; 5 = Sangat setuju.
-
-### Pernyataan SUS (System Usability Scale) — versi Bahasa Indonesia
+Gunakan skala 1–5: 1 = Sangat tidak setuju; 5 = Sangat setuju.
 
 1. Saya ingin menggunakan prototype ini kembali ketika membutuhkan simulasi alur pembayaran.
 2. Saya merasa prototype ini terlalu rumit untuk digunakan.
@@ -65,31 +41,45 @@ Pilih satu jawaban untuk setiap pernyataan:
 9. Saya merasa percaya diri ketika menggunakan prototype ini.
 10. Saya perlu mempelajari banyak hal terlebih dahulu sebelum dapat menggunakan prototype ini.
 
-### Pertanyaan tambahan terkait alur VA
+### Penilaian khusus alur VA (skala 1–5)
 
-11. Informasi pilihan metode pembayaran mudah ditemukan. (1–5)
-12. Status VA tersedia atau tidak tersedia mudah dipahami. (1–5)
-13. Saat VA tidak tersedia, saya memahami langkah berikutnya. (1–5)
-14. Pilihan metode alternatif mudah dipahami. (1–5)
-15. Saya memahami bahwa transaksi pada prototype hanya simulasi. (1–5)
+11. Informasi pilihan metode pembayaran mudah ditemukan.
+12. Status VA tersedia atau tidak tersedia mudah dipahami.
+13. Saat VA tidak tersedia, saya memahami langkah berikutnya.
+14. Pilihan metode alternatif mudah dipahami.
+15. Feedback setelah memilih metode menjelaskan apa yang terjadi.
+16. Saya memahami bahwa data dan konfirmasi pada prototype hanya simulasi.
 
-## D. Pertanyaan Terbuka
+### Pertanyaan terbuka
 
-16. Bagian mana yang paling mudah Anda pahami? Jelaskan.
-17. Bagian mana yang paling membingungkan atau membuat Anda ragu?
-18. Apakah pesan “VA tidak tersedia” sudah menjelaskan kondisi dan langkah berikutnya? Mengapa?
-19. Apa saran Anda untuk memperbaiki prototype ini?
+17. Bagian paling mudah dipahami pada Prototype A?
+18. Bagian yang paling membingungkan pada Prototype A?
+19. Saran perbaikan Prototype A?
 
-## E. Pernyataan Penutup
+## C. Penilaian Setelah Prototype B (PRD + UX Skill)
 
-Terima kasih telah membantu evaluasi prototype. Jawaban Anda akan diringkas secara anonim untuk tugas Rekayasa Interaksi (UX).
+Isi segera setelah menyelesaikan tugas T1–T4 di Prototype B. Gunakan skala dan pertanyaan yang sama.
 
-## Catatan Pengolahan SUS
+Ulangi SUS item 1–10 dan penilaian alur VA item 11–16 dari bagian B, serta jawab:
+17. Bagian paling mudah dipahami pada Prototype B?
+18. Bagian yang paling membingungkan pada Prototype B?
+19. Saran perbaikan Prototype B?
 
-Gunakan hanya 10 item SUS nomor 1–10 untuk menghitung skor SUS. Item nomor 11–15 adalah pertanyaan tambahan dan tidak dimasukkan ke skor SUS.
+## D. Perbandingan Setelah Kedua Versi
 
-- Item ganjil (1, 3, 5, 7, 9): kontribusi = jawaban − 1.
-- Item genap (2, 4, 6, 8, 10): kontribusi = 5 − jawaban.
-- Jumlah seluruh kontribusi dikalikan 2,5.
-- Skor SUS berada pada rentang 0–100.
-- Laporkan hasil tiap partisipan dan ringkasan deskriptif. Untuk jumlah partisipan kecil, hindari generalisasi yang luas.
+20. Versi mana yang menurut Anda lebih mudah dipahami? Prototype A / Prototype B / Sama saja.
+21. Versi mana yang menjelaskan kondisi VA tidak tersedia dengan lebih jelas? A / B / Sama saja.
+22. Versi mana yang lebih membantu Anda memilih alternatif pembayaran? A / B / Sama saja.
+23. Versi mana yang memberi feedback setelah memilih metode dengan lebih jelas? A / B / Sama saja.
+24. Apa alasan utama pilihan Anda?
+25. Perubahan apa yang paling membantu atau masih perlu diperbaiki?
+
+## E. Perhitungan SUS
+
+Hitung skor SUS terpisah untuk A dan B:
+- Item ganjil 1, 3, 5, 7, 9: jawaban dikurangi 1.
+- Item genap 2, 4, 6, 8, 10: 5 dikurangi jawaban.
+- Jumlah kontribusi dikalikan 2,5.
+- Skor 0–100.
+
+Item khusus alur VA (11–16) dan pertanyaan perbandingan tidak masuk skor SUS. Laporkan skor A dan B per partisipan serta rata-rata secara terpisah.

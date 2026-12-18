@@ -4,17 +4,17 @@
 
 Proyek berangkat dari WS5–WS8. Pola kebutuhan VA yang paling konsisten muncul dari R2 dan R3: keduanya pernah membutuhkan VA untuk belanja online, pernah mencarinya di Aladin, menganggapnya lebih mudah, dan menggunakan layanan/aplikasi lain ketika VA tidak ditemukan.
 
-Jawaban R1 pada pengalaman membutuhkan VA tidak konsisten sehingga tidak dijadikan bukti utama. Penelitian awal hanya melibatkan tiga responden dan tidak boleh digeneralisasi ke seluruh pengguna Aladin.
+Jawaban R1 mengenai pengalaman membutuhkan VA tidak konsisten sehingga tidak dijadikan bukti utama. Penelitian awal hanya melibatkan tiga responden dan tidak boleh digeneralisasi ke seluruh pengguna Aladin.
 
 Persona Rani adalah nama samaran/persona komposit yang terutama merepresentasikan pola R2 dan R3.
 
 ## 2. Problem Statement
 
-Pengguna yang membutuhkan VA untuk pembayaran belanja online perlu mengetahui apakah metode tersebut tersedia di Aladin. Ketika VA tidak ditemukan atau tidak tersedia, pengguna dapat berpindah ke aplikasi mobile banking lain. Pengalaman tersebut menunjukkan kebutuhan atas pilihan pembayaran yang jelas, kepastian status VA, dan arahan alternatif.
+Pengguna yang membutuhkan VA untuk pembayaran belanja online perlu mengetahui apakah metode tersebut tersedia di Aladin. Ketika VA tidak ditemukan atau tidak tersedia, pengguna dapat berpindah ke aplikasi mobile banking lain. Hal ini menunjukkan kebutuhan atas pilihan pembayaran yang jelas, kepastian status VA, dan arahan alternatif.
 
 ## 3. User Goals
 
-1. Menemukan metode pembayaran yang sesuai dengan kebutuhan transaksi.
+1. Menemukan metode pembayaran yang sesuai.
 2. Mengetahui apakah VA tersedia.
 3. Memahami tindakan berikutnya ketika VA tidak tersedia.
 4. Menyelesaikan alur dengan informasi yang jelas dan mudah dipahami.
@@ -33,35 +33,51 @@ Pengguna yang membutuhkan VA untuk pembayaran belanja online perlu mengetahui ap
 ## 5. Target Scenario
 
 ### Skenario 1 — VA tersedia
-Pengguna mencari metode pembayaran → menemukan VA → memahami status tersedia → memeriksa ringkasan → mencapai konfirmasi simulasi.
+Pengguna mencari metode → menemukan VA → memahami status tersedia → memeriksa ringkasan → mencapai konfirmasi simulasi.
 
 ### Skenario 2 — VA tidak tersedia
-Pengguna mencari metode pembayaran → mendapatkan pesan VA tidak tersedia → memahami penjelasan → melihat alternatif → memilih metode alternatif.
+Pengguna mencari metode → mendapatkan pesan status → memahami konsekuensi → melihat alternatif → memilih satu metode → menerima ringkasan pilihan simulasi.
 
 ## 6. UX Principles
 
-- **Visibility:** status VA harus mudah ditemukan.
-- **Plain language:** gunakan istilah sederhana dan pesan yang menjelaskan tindakan berikutnya.
-- **User control:** sediakan tombol kembali dan pilihan alternatif.
-- **Consistency:** istilah dan perilaku tombol konsisten antarlayar.
-- **Feedback:** setiap aksi penting memberikan respons yang dapat dipahami.
-- **Honest simulation:** jangan memberi kesan transaksi atau pengecekan real-time benar-benar terjadi.
-- **Evidence-based:** setiap perubahan UX harus terhubung dengan kebutuhan atau bukti yang tersedia.
+- **Visibility:** status VA mudah ditemukan.
+- **Plain language:** pesan menjelaskan keadaan dan tindakan berikutnya.
+- **User control:** sediakan pilihan, ubah pilihan, dan tombol kembali.
+- **Consistency:** istilah dan perilaku tombol konsisten.
+- **Feedback:** setiap aksi penting memberi respons yang jelas.
+- **Honest simulation:** tidak memberi kesan pemeriksaan real-time atau pembayaran nyata.
+- **Evidence-based:** keputusan desain ditautkan dengan kebutuhan dan bukti.
 
-## 7. Evaluation Focus
+## 7. Peningkatan UX pada Prototype B
 
-Evaluasi UX diarahkan pada:
-1. Apakah partisipan dapat menemukan metode VA?
-2. Apakah partisipan memahami status VA tersedia?
-3. Apakah partisipan memahami status VA tidak tersedia dan menemukan alternatif?
-4. Apakah partisipan dapat menyelesaikan alur dengan sedikit kesalahan/bantuan?
-5. Apakah partisipan memahami bahwa seluruh data pembayaran merupakan simulasi?
+Prototype B memperkuat recovery path ketika VA tidak tersedia:
+1. Menyatakan status secara eksplisit.
+2. Menjelaskan arti status bagi pengguna.
+3. Menyebutkan bahwa status adalah kondisi simulasi, bukan pemeriksaan bank real-time.
+4. Menampilkan urutan tiga langkah selanjutnya.
+5. Memperlihatkan preview QRIS, Transfer Bank, dan E-Wallet.
+6. Menjelaskan fungsi serta kebutuhan setiap metode alternatif.
+7. Menonaktifkan CTA sampai pengguna memilih satu metode.
+8. Menampilkan ringkasan pilihan, langkah konseptual, dan disclaimer setelah pengguna melanjutkan.
+9. Menyediakan aksi mengubah pilihan dan kembali.
 
-Hasil pengujian belum dinyatakan pada dokumen spesifikasi ini. Hasil aktual harus dicatat pada paket `pengujian-ux/`.
+Perubahan ini terutama menargetkan UX-03 dan UX-04 serta mendukung UX-01. Efektivitasnya belum terbukti sampai pengujian pengguna dilakukan.
 
-## 8. Limitations
+## 8. Evaluation Focus
+
+1. Apakah pengguna menemukan metode VA?
+2. Apakah pengguna memahami status VA tersedia?
+3. Apakah pengguna memahami status tidak tersedia dan langkah berikutnya?
+4. Apakah pengguna dapat membedakan serta memilih alternatif?
+5. Apakah feedback pilihan metode jelas?
+6. Apakah pengguna memahami bahwa transaksi hanya simulasi?
+
+Hasil pengujian belum dinyatakan di spesifikasi ini. Hasil aktual dicatat pada folder `pengujian-ux/`.
+
+## 9. Limitations
 
 - Data awal berasal dari tiga responden.
-- Hasil wawancara awal bukan hasil usability testing prototype.
+- Hasil wawancara awal bukan hasil usability testing.
 - Persona Rani adalah persona komposit.
 - Prototype tidak terhubung ke sistem bank atau layanan pembayaran nyata.
+- Keunggulan usability Prototype B belum dapat diklaim tanpa pengujian komparatif.
