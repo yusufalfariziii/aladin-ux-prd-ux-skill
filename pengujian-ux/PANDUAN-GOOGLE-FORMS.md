@@ -6,10 +6,13 @@ Form ini menilai dua prototype dengan instrumen yang sama. Setiap partisipan men
 
 ## Tautan Prototype
 
-- Prototype A — PRD Only: https://yusufalfariziii.github.io/aladin-ux-vibe-code/
-- Prototype B — PRD + UX Skill: https://yusufalfariziii.github.io/aladin-ux-prd-ux-skill/
+- Prototype A: https://yusufalfariziii.github.io/aladin-ux-vibe-code/
+- Prototype B: https://yusufalfariziii.github.io/aladin-ux-prd-ux-skill/
 
 ## Struktur Google Form
+
+**Catatan untuk moderator:** jangan menyebut bahwa A adalah PRD Only dan B adalah PRD + UX Skill kepada partisipan. Sebut hanya Prototype A dan Prototype B sampai seluruh penilaian selesai untuk mengurangi bias harapan.
+
 
 ### Section 1 — Persetujuan dan Profil
 Masukkan persetujuan, kode anonim, rentang usia, pengalaman belanja online, mobile banking, VA, perangkat/browser, tanggal/waktu, serta urutan versi yang dicoba.

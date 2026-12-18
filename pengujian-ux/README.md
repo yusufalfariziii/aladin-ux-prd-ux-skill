@@ -5,7 +5,7 @@
 - **Prototype A — PRD Only (baseline):** https://yusufalfariziii.github.io/aladin-ux-vibe-code/
 - **Prototype B — PRD + UX Skill (enhanced):** https://yusufalfariziii.github.io/aladin-ux-prd-ux-skill/
 
-Gunakan kedua versi untuk setiap partisipan. Jangan mengganti versi di tengah satu rangkaian tugas tanpa mencatatnya.
+Gunakan kedua versi untuk setiap partisipan. Sebut hanya Prototype A dan Prototype B kepada partisipan; jangan menjelaskan metode pengembangan di balik masing-masing versi sampai pengujian selesai. Jangan mengganti versi di tengah satu rangkaian tugas tanpa mencatatnya.
 
 ## Isi Paket
 

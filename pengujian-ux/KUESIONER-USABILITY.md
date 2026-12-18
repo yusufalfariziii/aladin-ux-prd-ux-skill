@@ -2,11 +2,14 @@
 
 ## Petunjuk
 
+Moderator memberikan tautan sesuai urutan A/B dan tidak menjelaskan metode pengembangan di balik setiap versi sebelum pengujian selesai. Partisipan hanya diberi tahu bahwa mereka mencoba dua rancangan yang disebut Prototype A dan Prototype B.
+
+
 Partisipan mencoba kedua prototype dan mengisi penilaian ini **dua kali**: satu kali setelah Prototype A dan satu kali setelah Prototype B. Gunakan pertanyaan yang sama untuk masing-masing versi. Setelah dua penilaian selesai, jawab pertanyaan perbandingan pada bagian akhir.
 
-Prototype A — PRD Only: https://yusufalfariziii.github.io/aladin-ux-vibe-code/
+Prototype A: https://yusufalfariziii.github.io/aladin-ux-vibe-code/
 
-Prototype B — PRD + UX Skill: https://yusufalfariziii.github.io/aladin-ux-prd-ux-skill/
+Prototype B: https://yusufalfariziii.github.io/aladin-ux-prd-ux-skill/
 
 Seluruh data transaksi adalah simulasi. Jangan memasukkan PIN, OTP, password, nomor rekening, atau informasi finansial pribadi.
 

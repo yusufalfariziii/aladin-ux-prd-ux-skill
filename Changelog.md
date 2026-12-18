@@ -1,5 +1,10 @@
 # Changelog — PRD Only + UX Skill
 
+## [1.3.1] — 2026-12-18
+### Changed
+- Changed participant-visible version labels to neutral “Prototype A” and “Prototype B” to reduce expectation bias.
+- Updated questionnaire and Google Forms guide to avoid revealing the development approach before sessions are completed.
+
 ## [1.3.0] — 2026-12-18
 ### Changed
 - Enhanced Prototype B while preserving PRD Only as the baseline Prototype A.
