@@ -8,6 +8,7 @@ function Header({ title, subtitle, onBack, showBack = false }) {
   return (
     <header className="app-header">
       <div className="status-row"><span>09.41</span><span>▮▮▮　◉　▰</span></div>
+      <div className="prototype-version-label">PROTOTYPE B · PRD + UX SKILL</div>
       <div className="brand-row">
         <span className="brand">Aladin</span>
         <div className="header-actions" aria-label="Akun dan notifikasi"><span>♧</span><span>♙</span></div>
@@ -192,16 +193,40 @@ function Confirmation({ onBack, onFinish, onHome, onQRIS }) {
 function Unavailable({ go, onBack, onHome, onQRIS }) {
   return (
     <>
-      <Header title="Pembayaran" subtitle="Informasi metode yang belum tersedia." onBack={onBack} showBack />
+      <Header title="Virtual Account tidak tersedia" subtitle="Informasi status dan langkah berikutnya." onBack={onBack} showBack />
       <main className="screen-content">
-        <div className="order-card"><div className="order-icon">▣</div><div className="method-copy"><strong>Belanja Online</strong><small>Contoh transaksi • data simulasi</small></div><strong className="price">Rp150.000</strong></div>
-        <div className="status-card unavailable"><b>ⓘ　Virtual Account tidak tersedia</b><p>Pada skenario ini, metode Virtual Account belum dapat digunakan. Kamu masih dapat melihat pilihan pembayaran lain.</p></div>
-        <h2 className="section-title">Metode Pembayaran Lain</h2>
-        <div className="alternative-row"><Icon>▣</Icon><span className="method-copy"><strong>QRIS</strong><small>Bayar dengan scan kode QR</small></span><span>›</span></div>
-        <div className="alternative-row"><Icon>▥</Icon><span className="method-copy"><strong>Transfer Bank</strong><small>Transfer ke rekening tujuan</small></span><span>›</span></div>
-        <div className="alternative-row"><Icon>▰</Icon><span className="method-copy"><strong>E-Wallet</strong><small>Pembayaran melalui dompet digital</small></span><span>›</span></div>
-        <button className="primary-button" onClick={() => go("alternatives")}>Pilih Metode Lain</button>
-        <button className="secondary-button" onClick={onBack}>Kembali</button>
+        <div className="order-card">
+          <div className="order-icon">▣</div>
+          <div className="method-copy"><strong>Belanja Online</strong><small>Contoh pesanan · data simulasi</small></div>
+          <strong className="price">Rp150.000</strong>
+        </div>
+
+        <section className="unavailable-explanation" aria-labelledby="unavailable-title">
+          <div className="unavailable-status-line"><span className="unavailable-status-icon" aria-hidden="true">!</span><span>STATUS METODE PEMBAYARAN</span></div>
+          <h2 id="unavailable-title">Virtual Account belum dapat digunakan</h2>
+          <p>Untuk skenario pesanan ini, pembayaran melalui Virtual Account tidak tersedia. Ini adalah kondisi simulasi pada prototype, bukan pemeriksaan status rekening atau layanan bank secara langsung.</p>
+          <div className="unavailable-summary"><strong>Apa artinya?</strong><span>Kamu belum bisa melanjutkan pembayaran dengan VA pada skenario ini. Pesanan contoh tetap dapat dilihat dan kamu bisa mempertimbangkan metode lain.</span></div>
+        </section>
+
+        <section className="next-step-card" aria-labelledby="next-step-heading">
+          <h2 id="next-step-heading">Apa yang bisa kamu lakukan?</h2>
+          <ol>
+            <li><strong>Lihat pilihan lain</strong><span>Periksa metode alternatif yang ditampilkan pada prototype.</span></li>
+            <li><strong>Pilih satu metode</strong><span>Pilih metode yang menurutmu paling sesuai untuk skenario ini.</span></li>
+            <li><strong>Periksa ringkasan pilihan</strong><span>Prototype akan menunjukkan umpan balik simulasi, tanpa memproses pembayaran.</span></li>
+          </ol>
+        </section>
+
+        <section className="alternative-preview" aria-labelledby="alternative-preview-heading">
+          <div className="section-heading"><h2 id="alternative-preview-heading">Pilihan metode alternatif</h2><span className="option-count">3 opsi</span></div>
+          <div className="alternative-preview-row"><span className="alternative-symbol">▦</span><span><strong>QRIS</strong><small>Simulasi pembayaran melalui kode QR.</small></span></div>
+          <div className="alternative-preview-row"><span className="alternative-symbol">▥</span><span><strong>Transfer Bank</strong><small>Simulasi transfer ke rekening tujuan.</small></span></div>
+          <div className="alternative-preview-row"><span className="alternative-symbol">▰</span><span><strong>E-Wallet</strong><small>Simulasi pembayaran melalui dompet digital.</small></span></div>
+        </section>
+
+        <button className="primary-button" onClick={() => go("alternatives")}>Lihat dan Pilih Metode Alternatif <span aria-hidden="true">›</span></button>
+        <p className="primary-action-hint">Kamu akan melihat penjelasan singkat setiap metode sebelum memilih.</p>
+        <button className="secondary-button" onClick={onBack}>Kembali ke halaman sebelumnya</button>
       </main>
       <BottomNav active="qris" onHome={onHome} onPayment={onQRIS} />
     </>
@@ -209,28 +234,99 @@ function Unavailable({ go, onBack, onHome, onQRIS }) {
 }
 
 function Alternatives({ onBack, onHome, onQRIS }) {
-  const [selected, setSelected] = useState("QRIS");
-  const [message, setMessage] = useState("");
+  const [selected, setSelected] = useState("");
+  const [showFeedback, setShowFeedback] = useState(false);
   const methods = [
-    {name:"QRIS", description:"Bayar dengan scan kode QR", icon:"▣"},
-    {name:"Transfer Bank", description:"Transfer ke rekening tujuan", icon:"▥"},
-    {name:"E-Wallet", description:"DANA, OVO, GoPay, dan lainnya", icon:"▰"}
+    {
+      name: "QRIS",
+      description: "Pembayaran dengan memindai kode QR yang disediakan merchant.",
+      requirement: "Dalam transaksi nyata, kamu memerlukan kode QR dari merchant.",
+      next: "Prototype akan memperlihatkan ringkasan pilihan QRIS. Tidak ada kode QR yang dibuat atau dipindai."
+    },
+    {
+      name: "Transfer Bank",
+      description: "Pembayaran dengan transfer ke rekening tujuan merchant.",
+      requirement: "Dalam transaksi nyata, kamu perlu memeriksa nama bank, nomor rekening, dan nama penerima.",
+      next: "Prototype akan memperlihatkan ringkasan pilihan Transfer Bank. Tidak ada nomor rekening atau instruksi transfer nyata."
+    },
+    {
+      name: "E-Wallet",
+      description: "Pembayaran melalui dompet digital yang didukung merchant.",
+      requirement: "Dalam transaksi nyata, kamu perlu memastikan merchant menerima dompet digital yang kamu gunakan.",
+      next: "Prototype akan memperlihatkan ringkasan pilihan E-Wallet. Tidak ada aplikasi dompet digital yang dibuka atau dihubungkan."
+    }
   ];
+  const selectedMethod = methods.find(method => method.name === selected);
+
   return (
     <>
-      <Header title="Metode Pembayaran" subtitle="Pilih metode untuk simulasi berikutnya." onBack={onBack} showBack />
+      <Header title="Pilih metode alternatif" subtitle="Bandingkan pilihan sebelum menentukan langkah berikutnya." onBack={onBack} showBack />
       <main className="screen-content">
-        <div className="order-card"><div className="order-icon">▣</div><div className="method-copy"><strong>Belanja Online</strong><small>Contoh transaksi</small></div><strong className="price">Rp150.000</strong></div>
-        <h2 className="section-title">Pilih Metode Pembayaran</h2>
-        {methods.map(method => (
-          <button key={method.name} className={`selectable-method ${selected === method.name ? "selected" : ""}`} onClick={() => {setSelected(method.name);setMessage("");}}>
-            <Icon>{method.icon}</Icon><span className="method-copy"><strong>{method.name}</strong><small>{method.description}</small></span><span className="radio">{selected === method.name ? "●" : "○"}</span>
-          </button>
-        ))}
-        <div className="info-banner"><b>Informasi</b><span>Pilihan di atas hanya untuk menunjukkan bagaimana pengguna dapat memilih alternatif saat VA tidak tersedia.</span></div>
-        <button className="primary-button" onClick={() => setMessage(`${selected} dipilih. Ini hanya simulasi dan belum melakukan transaksi.`)}>Lanjutkan</button>
-        {message && <div className="feedback-message" role="status">{message}</div>}
-        <button className="secondary-button" onClick={onBack}>Kembali</button>
+        <div className="flow-context-banner">
+          <span className="flow-context-icon" aria-hidden="true">i</span>
+          <div><strong>VA tidak tersedia pada skenario ini</strong><p>Pilih satu metode di bawah. Kamu dapat membaca fungsi dan hal yang perlu disiapkan sebelum melanjutkan simulasi.</p></div>
+        </div>
+
+        <div className="order-card">
+          <div className="order-icon">▣</div>
+          <div className="method-copy"><strong>Belanja Online</strong><small>Contoh pesanan · data simulasi</small></div>
+          <strong className="price">Rp150.000</strong>
+        </div>
+
+        {!showFeedback ? (
+          <>
+            <div className="section-heading alternatives-heading"><h2>Metode yang dapat dipertimbangkan</h2><span className="option-count">Pilih 1</span></div>
+            <div className="method-choice-list" role="radiogroup" aria-label="Pilih metode pembayaran alternatif">
+              {methods.map((method, index) => (
+                <button
+                  key={method.name}
+                  type="button"
+                  role="radio"
+                  aria-checked={selected === method.name}
+                  className={`method-choice-card ${selected === method.name ? "is-selected" : ""}`}
+                  onClick={() => setSelected(method.name)}
+                >
+                  <span className="method-choice-icon" aria-hidden="true">{index === 0 ? "▦" : index === 1 ? "▥" : "▰"}</span>
+                  <span className="method-choice-content">
+                    <strong>{method.name}</strong>
+                    <small>{method.description}</small>
+                    <em>{method.requirement}</em>
+                  </span>
+                  <span className="choice-indicator" aria-hidden="true">{selected === method.name ? "●" : "○"}</span>
+                </button>
+              ))}
+            </div>
+
+            {selectedMethod ? (
+              <div className="selected-method-summary" role="status">
+                <span className="selected-summary-kicker">PILIHAN SEMENTARA</span>
+                <strong>{selectedMethod.name} dipilih</strong>
+                <p>{selectedMethod.next}</p>
+                <button className="change-selection-button" onClick={() => setSelected("")}>Batalkan pilihan</button>
+              </div>
+            ) : (
+              <div className="selection-prompt">Pilih salah satu metode untuk melihat ringkasan langkah berikutnya.</div>
+            )}
+
+            <button className="primary-button" disabled={!selected} onClick={() => setShowFeedback(true)}>Lanjutkan dengan {selected || "metode pilihan"} <span aria-hidden="true">›</span></button>
+            <p className="primary-action-hint">Tombol aktif setelah kamu memilih satu metode.</p>
+          </>
+        ) : (
+          <section className="alternative-feedback-panel" aria-live="polite">
+            <div className="feedback-success-icon" aria-hidden="true">✓</div>
+            <span className="selected-summary-kicker">RINGKASAN PILIHAN SIMULASI</span>
+            <h2>{selectedMethod.name} menjadi pilihanmu</h2>
+            <p>Prototype mencatat pilihan {selectedMethod.name} untuk demonstrasi ini.</p>
+            <div className="feedback-detail-row"><strong>Pesanan contoh</strong><span>Belanja Online</span></div>
+            <div className="feedback-detail-row"><strong>Nominal simulasi</strong><span>Rp150.000</span></div>
+            <div className="feedback-detail-row"><strong>Metode dipilih</strong><span>{selectedMethod.name}</span></div>
+            <div className="feedback-next-step"><strong>Langkah selanjutnya</strong><span>{selectedMethod.next}</span></div>
+            <div className="simulation-disclaimer"><strong>Ini bukan pembayaran.</strong><span>Tidak ada saldo yang dipotong, rekening yang diakses, atau transaksi yang dikirim. Semua informasi pada halaman ini hanya simulasi prototype.</span></div>
+            <button className="secondary-button" onClick={() => setShowFeedback(false)}>Ubah metode pilihan</button>
+          </section>
+        )}
+
+        <button className="text-back-link" onClick={onBack}>‹ Kembali ke informasi VA tidak tersedia</button>
       </main>
       <BottomNav active="qris" onHome={onHome} onPayment={onQRIS} />
     </>
